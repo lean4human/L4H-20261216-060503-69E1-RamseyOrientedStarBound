@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-060503-69E1-RamseyOrientedStarBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a1219c689af1b4f9ad1f80c9e1511dd6e27cd2cf2ec9ac9e4621aaa22aade6c3",
+      "source": {
+        "revision": "dd805275e2a78479facb46acb4950c8674032c6b",
+        "path": "README.md",
+        "sha256": "4f1c4dd322b7381b6d705b3124af85e22e314f6dbc2d2f1058c4db845c7b6fc3",
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 6, final paragraph, oriented star",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "If $H$ is a subdivision of an arbitrarily oriented star with arbitrary positive arc multiplicities and at least one new internal vertex per arc, every tournament of order $4|V(H)|$ contains a copy of $H$.",
+          "title": "An oriented Ramsey bound for subdivisions of oriented stars",
+          "value": "The restriction permits both directions at the center on different leaves."
+        },
+        "zh": {
+          "statement": "若 $H$ 是任意定向星形图的细分图，每种弧的重数可为任意正整数且每条弧至少有一个新的内部顶点，则每个阶数为 $4|V(H)|$ 的锦标赛都包含 $H$ 的副本。",
+          "title": "定向星形图细分图的有向 Ramsey 上界",
+          "value": "同一中心与不同叶子之间的弧可以有不同方向。"
+        }
+      }
+    }
+  }
 }
