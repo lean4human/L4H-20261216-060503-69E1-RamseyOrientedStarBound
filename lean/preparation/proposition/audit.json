@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "单个中心零弧时只断言在四点锦标赛中嵌入一个点，平凡成立。",
+      "clause": "full-claim",
+      "conclusion": "四倍界按原顶点加每一弧内点之和计算。",
+      "definitions": "拓扑重编号容许中心前后均有叶。同一叶的平行弧只能同向。",
+      "dependencies": "按弧编号的依赖和保留多重弧内点。",
+      "hypotheses": "无孤立叶，弧重数为正，替代路径内部非空。",
+      "nonvacuity": "取三点中间点为中心，两条弧分别入和出，包含混合定向。",
+      "quantifiers": "任意顶点及弧数上，只要存在合适中心，即对全部给定规模的锦标赛要求嵌入。",
+      "scope_and_credit": "Ai、Shi、Yuster 仅在第六节末句陈述该界，参考资料恰未标为完整证明。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "aef9bcd3223c0372e1c3d7fce46472474a1c922eca784bcb267241d415dfb852",
+  "repository": "lean4human/L4H-20261216-060503-69E1-RamseyOrientedStarBound",
+  "reviewer_operation": "site-review-wk55J8boA-WhMngCDlCP_b5PnuB3Xe_vLVv5BJEcuNk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 11 页第六节末段第二族。所有弧与同一中心关联，每个其余顶点必须以某种方向连向中心。 可在中心的两边分别放置入叶与出叶，区别于固定三点全连的情形。",
+  "source_digest": "4f1c4dd322b7381b6d705b3124af85e22e314f6dbc2d2f1058c4db845c7b6fc3",
+  "target_id": "proposition"
+}
